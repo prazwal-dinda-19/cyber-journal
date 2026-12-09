@@ -1,0 +1,69 @@
+DAY 1 – COUNTING AND PROBABILITY
+
+Date: 9 December 2026
+Shift: 2
+Topics: Combinations and Probability Without Replacement
+
+
+1. COMBINATIONS
+
+Problem:
+Find the number of ways to choose 3 objects from 6 objects.
+
+Formula:
+nCr = n! / (r! × (n-r)!)
+
+Calculation:
+
+6C3 = 6! / (3! × 3!)
+    = (6 × 5 × 4) / (3 × 2 × 1)
+    = 120 / 6
+    = 20
+
+Answer: 20 combinations.
+
+
+2. PROBABILITY WITHOUT REPLACEMENT
+
+Problem:
+A bag contains 3 red balls and 7 blue balls. Two balls are drawn without replacement. Find the probability that both balls are red.
+
+Step 1: Total number of balls
+
+3 + 7 = 10
+
+Step 2: Total possible combinations
+
+10C2 = 10! / (2! × 8!)
+     = (10 × 9) / (2 × 1)
+     = 45
+
+Step 3: Favourable combinations
+
+3C2 = 3! / (2! × 1!)
+    = 3
+
+Step 4: Probability
+
+P(Both Red) = Favourable Outcomes / Total Outcomes
+            = 3 / 45
+            = 1 / 15
+
+Answer: 1/15.
+
+
+3. KEY LEARNINGS
+
+1. Combinations count selections where order does not matter.
+2. Probability is calculated by dividing favourable outcomes by total possible outcomes.
+3. Without replacement means the selected object is not returned before the next draw.
+
+
+4. COMPLETION STATUS
+
+Q1 – Combinations: COMPLETED
+Q2 – Probability: COMPLETED
+Paper calculations: COMPLETED
+Answer verification: COMPLETED
+
+OVERALL STATUS: COMPLETED
