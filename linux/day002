@@ -1,0 +1,14 @@
+Day 2 – Linux and CLI
+Date: 10 December 2026
+Topic: Filesystem Tree; Absolute vs. Relative Paths
+Lab: JSLinux
+1. What I Learned — Shift 1
+1. Linux organizes files in a hierarchical directory structure. It has a single filesystem tree starting from the root directory (/), unlike Windows, which uses separate drive letters.
+2. The pwd command displays the absolute path of the current working directory.
+3. The cd command changes the current working directory to the specified location. Typing cd without an argument takes us to the home directory.
+4. An absolute pathname specifies a location starting from the root directory (/), while a relative pathname specifies a location in relation to the current working directory.
+5. . represents the current directory, while .. represents the parent directory. These references are useful when navigating through directories.
+2. Result — Shift 1
+Studied the Linux filesystem hierarchy, learned how to identify the current working directory, and understood how to navigate using absolute and relative pathnames.
+
+Status: Day 2 – Shift 1 Completed.
