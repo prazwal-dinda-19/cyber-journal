@@ -1,0 +1,17 @@
+Day 2 — Shift 2: Bitwise Tracing
+
+Q1. 153 XOR 172
+153 = 10011001
+172 = 10101100
+Result = 00110101 = 53
+
+Q2. (153 AND 172) << 4
+153 AND 172 = 10001000 = 136
+136 << 4 = 100010000000 = 2176
+
+Concepts learned:
+- Binary conversion
+- XOR
+- AND
+- Left shift
+- 8-bit vs full integer results
