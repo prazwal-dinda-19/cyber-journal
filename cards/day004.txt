@@ -1,0 +1,23 @@
+Q1. What is a shell?
+A. A shell is an interpreter or interface between the user and the operating system, acting as a bridge between them.
+
+Q2. What is a command prompt?
+A. A command prompt is a collection of characters displayed by the shell in the terminal to indicate that it is ready to receive commands.
+
+Q3. What is a command in Linux?
+A. A command is an instruction given by the user to the shell through the terminal.
+
+Q4. What is an option in a Linux command?
+A. An option is an additional character or set of characters that modifies, specifies, or adjusts the behaviour of a command.
+
+Q5. What is the difference between an absolute path and a relative path?
+A. An absolute path specifies the location of a file or directory starting from the root directory (/), whereas a relative path specifies its location with respect to the current working directory.
+
+Q6. What does pwd do in Linux?
+A. It displays the path of the current working directory, showing our location in the filesystem tree.
+
+Q7. What does ls -a do in Linux?
+A. It lists the contents of the current directory, including hidden files and directories (those beginning with a period).
+
+Q8. What does the history command do?
+A. It displays the history of commands previously entered by the user.
